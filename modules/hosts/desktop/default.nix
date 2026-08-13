@@ -19,6 +19,7 @@
             self.homeModules.base
             self.homeModules.fish
             self.homeModules.niri
+            self.homeModules.noctalia
             self.homeModules.ghostty
             self.homeModules.firefox
             self.homeModules.mise

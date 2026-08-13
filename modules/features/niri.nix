@@ -29,11 +29,15 @@
             width = 1;
           };
 
+          spawn-at-startup = [
+            { argv = [ "noctalia" ]; }
+          ];
+
           hotkey-overlay.skip-at-startup = true;
 
           binds = {
             "Mod+Shift+Slash".action.show-hotkey-overlay = [ ];
-            #TODO: add noctalia shell launcher here
+            "Mod+D".action.spawn-sh = [ "noctalia msg panel-toggle launcher" ];
             "Mod+Return".action.spawn = lib.getExe pkgs.ghostty;
             "Mod+B".action.spawn = "firefox";
 

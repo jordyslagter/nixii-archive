@@ -219,6 +219,26 @@
         "type": "github"
       }
     },
+    "noctalia": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1786646513,
+        "narHash": "sha256-iEd8o89RaAJHkuuzmUTXwh5RC0COs6GAL6tPgop3hDU=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "rev": "97ea97d28c98b01c583fcb0e16f3d6c5c13e593e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -227,11 +247,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1786642123,
-        "narHash": "sha256-gtqcAfiZ5b21Fz1edArflw5f0J5W1KJUUEY2KDYZM/Q=",
+        "lastModified": 1786654693,
+        "narHash": "sha256-ID0+VDHiF2K1fJHFSWCcSewqTRP0aowoUsD19YYd87U=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "c4c8c2c84de63e1abb84953d4ac4f550f4069347",
+        "rev": "f3b4c2942b75e073a30c2dd7b1a27e59ab637ae6",
         "type": "github"
       },
       "original": {
@@ -248,6 +268,7 @@
         "lazyvim": "lazyvim",
         "niri-flake": "niri-flake",
         "nixpkgs": "nixpkgs",
+        "noctalia": "noctalia",
         "nur": "nur"
       }
     },
