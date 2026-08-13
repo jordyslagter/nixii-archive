@@ -1,6 +1,6 @@
 {
-  flake.nixosModules.libreoffice = { pkgs, ... }: {
-    environment.systemPackages = with pkgs; [
+  flake.homeModules.libreoffice = { pkgs, ... }: {
+    home.packages = with pkgs; [
       libreoffice-still
       hunspell
       hunspellDicts.nl_NL

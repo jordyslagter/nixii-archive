@@ -12,7 +12,6 @@
       self.nixosModules.caps2esc
 
       self.nixosModules.docker
-      self.nixosModules.libreoffice
 
       {
         home-manager.users.loonii = {
@@ -24,6 +23,7 @@
             self.homeModules.firefox
             self.homeModules.mise
             self.homeModules.lazyvim
+            self.homeModules.libreoffice
           ];
 
           home.stateVersion = "26.05";
