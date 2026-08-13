@@ -9,9 +9,18 @@
     # additional functionality for lazyvim
     home.packages = with pkgs; [
       gh
-      lazygit
       lazydocker
     ];
+
+    programs.lazygit = {
+      enable = true;
+
+      settings = {
+        gui = {
+          language = "en";
+        };
+      };
+    };
 
     programs.lazyvim = {
       enable = true;
