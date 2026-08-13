@@ -1,0 +1,23 @@
+{
+  flake.nixosModules.fish = _: {
+    programs.fish.enable = true;
+  };
+
+  flake.homeModules.fish = { pkgs, ... }: {
+    home.packages = with pkgs; [
+      krabby
+    ];
+
+    programs.fish = {
+      enable = true;
+      shellInit = "set fish_greeting";
+      interactiveShellInit = "fish_vi_key_bindings";
+      shellInitLast = "krabby random --no-title --padding-left 5";
+      shellAliases = {
+        vi = "nvim";
+        vim = "nvim";
+        nrs = "sudo nixos-rebuild switch --flake ~/nixii/";
+      };
+    };
+  };
+}
