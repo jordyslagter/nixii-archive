@@ -45,7 +45,7 @@
         keybindings = lib.mkOptionDefault {
           "Mod4+w" = "kill";
           "Mod4+d" = "exec rofi -show drun";
-          "Mod4+i" = "exec firefox-esr";
+          "Mod4+i" = "exec firefox";
         };
       };
     };
