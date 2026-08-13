@@ -12,13 +12,17 @@
       lazydocker
     ];
 
-    programs.lazygit = {
-      enable = true;
+    programs = {
+      lazygit = {
+        enable = true;
 
-      settings = {
-        gui = {
-          language = "en";
-        };
+        settings.gui.language = "en";
+      };
+
+      lazydocker = {
+        enable = true;
+
+        settings.gui.language = "en";
       };
     };
 
