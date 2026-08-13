@@ -8,7 +8,7 @@
       self.nixosModules.homeManager
 
       self.nixosModules.ly
-      self.nixosModules.sway
+      self.nixosModules.niri
       self.nixosModules.caps2esc
 
       self.nixosModules.docker
@@ -18,7 +18,7 @@
           imports = [
             self.homeModules.base
             self.homeModules.fish
-            self.homeModules.sway
+            self.homeModules.niri
             self.homeModules.ghostty
             self.homeModules.firefox
             self.homeModules.mise
