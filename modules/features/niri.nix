@@ -43,14 +43,49 @@
         settings = {
           xwayland-satellite.path = lib.getExe pkgs.xwayland-satellite;
 
+          window-rules = [
+            # https://docs.noctalia.dev/noctalia/compositor-settings/niri/?section=compositor-settings#compositor-settings
+            {
+              matches = [
+                {
+                  app-id = "dev.noctalia.Noctalia";
+                }
+              ];
+              open-floating = true;
+              default-column-width.fixed = 1080;
+              default-window-height.fixed = 920;
+            }
+          ];
+
+          debug = {
+            # https://docs.noctalia.dev/noctalia/compositor-settings/niri/?section=compositor-settings#compositor-settings
+            honor-xdg-activation-with-invalid-serial = [ ];
+          };
+
+          layer-rules = [
+            # https://docs.noctalia.dev/noctalia/compositor-settings/niri/?section=option-1-blurred-overview-wallpaper#option-1-blurred-overview-wallpaper
+            {
+              matches = [
+                {
+                  namespace = "^noctalia-backdrop";
+                }
+              ];
+              place-within-backdrop = true;
+            }
+          ];
+
           prefer-no-csd = true;
 
-          input.keyboard.xkb.layout = "us";
+          input = {
+            keyboard.xkb.layout = "us";
+            focus-follows-mouse.max-scroll-amount = "0%";
+          };
 
           layout.focus-ring = {
             width = 1;
           };
 
+          # don't need this because noctalia activates as systemd
           # spawn-at-startup = [
           #   { argv = [ "noctalia" ]; }
           # ];
@@ -59,11 +94,15 @@
 
           binds = {
             "Mod+Shift+Slash".action.show-hotkey-overlay = [ ];
-            "Mod+D".action.spawn-sh = [ "noctalia msg panel-toggle launcher" ];
             "Mod+Return".action.spawn = lib.getExe pkgs.ghostty;
+            # can't use lib.getExe here as it would launch the one without the home manager profile
             "Mod+B".action.spawn = "firefox";
 
-            # standard media key support
+            # https://docs.noctalia.dev/noctalia/compositor-settings/niri/?section=ipc-keybinds#ipc-keybinds
+            "Mod+Space".action.spawn-sh = [ "noctalia msg panel-toggle launcher" ];
+
+            # standard media key support, noctalia works with wpctl so no
+            # reason to lock it into noctalia's api
             "XF86AudioRaiseVolume" = {
               allow-when-locked = true;
               action.spawn-sh = [

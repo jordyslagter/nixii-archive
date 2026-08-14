@@ -9,6 +9,7 @@
 
       self.nixosModules.ly
       self.nixosModules.niri
+      self.nixosModules.noctalia
       self.nixosModules.caps2esc
 
       self.nixosModules.docker

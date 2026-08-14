@@ -1,22 +1,71 @@
 { inputs, ... }:
 
 {
-  flake.homeModules.noctalia = { pkgs, ... }: {
-    imports = [
-      inputs.noctalia.homeModules.default
-    ];
+  flake.nixosModules.noctalia = _: {
+    # https://docs.noctalia.dev/noctalia/getting-started/nixos/
+    networking.networkmanager.enable = true;
+    hardware.bluetooth.enable = true;
+    services.power-profiles-daemon.enable = true;
+    services.upower.enable = true;
+  };
 
-    programs.noctalia = {
-      enable = true;
-      systemd.enable = true;
+  flake.homeModules.noctalia =
+    { pkgs, ... }:
+    {
+      imports = [
+        inputs.noctalia.homeModules.default
+      ];
 
-      settings = {
-        theme = {
-          mode = "dark";
-          source = "builtin";
-          builtin = "Catppuccin";
+      programs.noctalia = {
+        enable = true;
+        systemd.enable = true;
+
+        settings = {
+          shell = {
+            corner_radius_scale = 0.0;
+            telemetry_enabled = false;
+            setup_wizard_enabled = false;
+            polkit_agent = true;
+            launch_apps_as_systemd_services = true;
+
+            # disable the shadow globally
+            shadow.alpha = 0.0;
+          };
+
+          theme = {
+            mode = "dark";
+            source = "builtin";
+            builtin = "Catppuccin";
+          };
+
+          bar.default = {
+            radius = 0;
+            margin_ends = 0;
+
+            start = [
+              "workspaces"
+            ];
+            center = [ "clock" ];
+            end = [
+              "tray"
+              "notifications"
+              "clipboard"
+              "volume"
+              "brightness"
+              "battery"
+              "session"
+            ];
+          };
+
+          # https://docs.noctalia.dev/noctalia/desktop/wallpaper/?section=backdrop#backdrop
+          backdrop = {
+            enabled = true;
+            blur_intensity = 0.5;
+            tint_intensity = 0.3;
+          };
+
+          dock.enabled = false;
         };
       };
     };
-  };
 }
