@@ -49,6 +49,8 @@
             radius = 0;
             margin_ends = 0;
 
+            background_opacity = 0.9;
+
             start = [
               "workspaces"
             ];
