@@ -274,11 +274,11 @@
             "Mod+Shift+8".action.move-column-to-workspace = 8;
             "Mod+Shift+9".action.move-column-to-workspace = 9;
 
-            "Mod+BracketLeft".action.consume-or-expel-window-left = [ ];
-            "Mod+BracketRight".action.consume-or-expel-window-right = [ ];
+            "Mod+BracketLeft".action.consume-window-into-column = [ ];
+            "Mod+BracketRight".action.expel-window-from-column = [ ];
 
-            "Mod+Comma".action.consume-window-into-column = [ ];
-            "Mod+Period".action.expel-window-from-column = [ ];
+            "Mod+Comma".action.consume-or-expel-window-left = [ ];
+            "Mod+Period".action.consume-or-expel-window-right = [ ];
 
             "Mod+R".action.switch-preset-column-width = [ ];
             "Mod+Shift+R".action.switch-preset-column-width-back = [ ];
