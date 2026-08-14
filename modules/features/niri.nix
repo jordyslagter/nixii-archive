@@ -77,7 +77,12 @@
           prefer-no-csd = true;
 
           input = {
-            keyboard.xkb.layout = "us";
+            keyboard = {
+              xkb.layout = "us";
+              # enable numlock by default
+              numlock = true;
+            };
+
             focus-follows-mouse.max-scroll-amount = "0%";
           };
 

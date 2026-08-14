@@ -26,6 +26,8 @@
 
         keyboard = {
           layout = "us";
+          # enable numlock by default
+          numlock = true;
         };
       };
     };
