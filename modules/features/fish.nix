@@ -12,7 +12,8 @@
       enable = true;
       shellInit = "set fish_greeting";
       interactiveShellInit = "fish_vi_key_bindings";
-      shellInitLast = "krabby random --no-title --padding-left 5";
+      # there's no 'interactiveShellInitLast' so we have to check manually
+      shellInitLast = "status is-interactive; and begin krabby random --no-title --padding-left 5; end";
       shellAliases = {
         vi = "nvim";
         vim = "nvim";

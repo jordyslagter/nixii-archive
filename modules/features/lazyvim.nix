@@ -119,5 +119,10 @@
         nixfmt # nix formatter
       ];
     };
+
+    home.sessionVariables = {
+      VISUAL = "nvim";
+      EDITOR = "nvim";
+    };
   };
 }
