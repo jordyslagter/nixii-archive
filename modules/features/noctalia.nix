@@ -41,8 +41,8 @@
           wallpaper = {
             enabled = true;
             fill_mode = "crop";
-            directory = "/home/loonii/.config";
-            default.path = "/home/loonii/.config/wallpaper2.png";
+            directory = "/home/loonii/Wallpapers";
+            default.path = "/home/loonii/Wallpapers/wallpaper.png";
           };
 
           bar.default = {
