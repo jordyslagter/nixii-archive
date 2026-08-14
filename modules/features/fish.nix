@@ -16,6 +16,11 @@
       shellAliases = {
         vi = "nvim";
         vim = "nvim";
+
+        bat = "bat --theme=\"Catppuccin Mocha\"";
+        cat = "bat --theme=\"Catppuccin Mocha\"";
+
+        nfu = "sudo nix flake update --flake ~/nixii/";
         nrs = "sudo nixos-rebuild switch --flake ~/nixii/";
       };
     };
