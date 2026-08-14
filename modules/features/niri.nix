@@ -93,7 +93,10 @@
                 numlock = true;
               };
 
-              focus-follows-mouse.max-scroll-amount = "0%";
+              focus-follows-mouse = {
+                enable = true;
+                max-scroll-amount = "0%";
+              };
             };
 
             layout = {
