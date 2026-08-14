@@ -7,6 +7,7 @@
       self.nixosModules.base
       self.nixosModules.homeManager
 
+      self.nixosModules.plymouth
       self.nixosModules.noctalia-greeter
       self.nixosModules.niri
       self.nixosModules.noctalia
@@ -21,6 +22,7 @@
             self.homeModules.fish
             self.homeModules.niri
             self.homeModules.noctalia
+            self.homeModules.wallpaper
             self.homeModules.ghostty
             self.homeModules.firefox
             self.homeModules.mise

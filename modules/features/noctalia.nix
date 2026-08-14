@@ -38,6 +38,13 @@
             builtin = "Catppuccin";
           };
 
+          wallpaper = {
+            enabled = true;
+            fill_mode = "crop";
+            directory = "/home/loonii/.config";
+            default.path = "/home/loonii/.config/wallpaper2.png";
+          };
+
           bar.default = {
             radius = 0;
             margin_ends = 0;
