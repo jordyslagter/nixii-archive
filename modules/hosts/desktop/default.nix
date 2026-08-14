@@ -7,7 +7,7 @@
       self.nixosModules.base
       self.nixosModules.homeManager
 
-      self.nixosModules.ly
+      self.nixosModules.noctalia-greeter
       self.nixosModules.niri
       self.nixosModules.noctalia
       self.nixosModules.caps2esc
