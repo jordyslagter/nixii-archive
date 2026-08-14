@@ -5,9 +5,29 @@
   flake.nixosModules.niri =
     { pkgs, ... }:
     {
+      environment.systemPackages = with pkgs; [
+        xwayland-satellite
+      ];
+
+      security.polkit.enable = true; # polkit
+      services.gnome.gnome-keyring.enable = true; # secret service
+
       # this needs to be here to be available in the display manager, but all
       # configuration should be done below in flake.homeModules.niri
       programs.niri.enable = true;
+
+      xdg.portal = {
+        enable = true;
+
+        extraPortals = with pkgs; [
+          xdg-desktop-portal-gnome
+        ];
+
+        # https://wiki.nixos.org/wiki/Niri
+        config.niri = {
+          "org.freedesktop.impl.portal.FileChooser" = [ "kde" ]; # "gtk" or "kde"
+        };
+      };
     };
 
   flake.homeModules.niri =
@@ -21,6 +41,8 @@
         enable = true;
 
         settings = {
+          xwayland-satellite.path = lib.getExe pkgs.xwayland-satellite;
+
           prefer-no-csd = true;
 
           input.keyboard.xkb.layout = "us";
@@ -29,9 +51,9 @@
             width = 1;
           };
 
-          spawn-at-startup = [
-            { argv = [ "noctalia" ]; }
-          ];
+          # spawn-at-startup = [
+          #   { argv = [ "noctalia" ]; }
+          # ];
 
           hotkey-overlay.skip-at-startup = true;
 
