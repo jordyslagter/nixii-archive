@@ -15,6 +15,7 @@
         jq
         ripgrep
         vim
+        yazi
       ];
     };
 
@@ -22,6 +23,13 @@
     programs.fzf = {
       enable = true;
       enableZshIntegration = true;
+    };
+
+    programs.yazi = {
+      enable = true;
+      enableZshIntegration = true;
+
+      settings.mgr.show_hidden = true;
     };
   };
 }
