@@ -6,6 +6,7 @@
       self.nixosModules.nixii-desktop-configuration
       self.nixosModules.base
       self.nixosModules.homeManager
+      self.nixosModules.zsh
 
       self.nixosModules.plymouth
       self.nixosModules.noctalia-greeter
@@ -19,7 +20,7 @@
         home-manager.users.loonii = {
           imports = [
             self.homeModules.base
-            self.homeModules.fish
+            self.homeModules.zsh
             self.homeModules.niri
             self.homeModules.noctalia
             self.homeModules.wallpaper

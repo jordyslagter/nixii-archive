@@ -13,13 +13,13 @@
 
     security.sudo.wheelNeedsPassword = false;
 
-    programs.fish.enable = true;
+    programs.zsh.enable = true;
 
     # TODO: make user name an option so that other people can use this config
     users.users.loonii = {
       isNormalUser = true;
       extraGroups = [ "wheel" ];
-      shell = pkgs.fish;
+      shell = pkgs.zsh;
     };
 
     nix.settings.experimental-features = [

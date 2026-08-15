@@ -15,6 +15,7 @@
     programs = {
       lazygit = {
         enable = true;
+        enableZshIntegration = true;
 
         settings.gui.language = "en";
       };

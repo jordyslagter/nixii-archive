@@ -2,7 +2,7 @@
   flake.homeModules.ghostty = _: {
     programs.ghostty = {
       enable = true;
-      enableFishIntegration = true;
+      enableZshIntegration = true;
       settings = {
         theme = "Catppuccin Mocha";
         background-opacity = 0.9;

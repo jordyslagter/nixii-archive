@@ -4,7 +4,7 @@
     programs.gpg.enable = true;
     programs.mise = {
       enable = true;
-      enableFishIntegration = true;
+      enableZshIntegration = true;
     };
   };
 }
