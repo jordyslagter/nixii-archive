@@ -25,7 +25,7 @@
 
         # https://wiki.nixos.org/wiki/Niri
         config.niri = {
-          "org.freedesktop.impl.portal.FileChooser" = [ "kde" ]; # "gtk" or "kde"
+          "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ]; # "gtk" or "kde"
         };
       };
     };
@@ -55,6 +55,16 @@
 
             window-rules = [
               # https://docs.noctalia.dev/noctalia/compositor-settings/niri/?section=compositor-settings#compositor-settings
+              {
+                geometry-corner-radius = {
+                  top-left = 5.0;
+                  top-right = 5.0;
+                  bottom-left = 5.0;
+                  bottom-right = 5.0;
+                };
+
+                clip-to-geometry = true;
+              }
               {
                 matches = [
                   {

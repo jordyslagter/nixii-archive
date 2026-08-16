@@ -21,7 +21,7 @@
           scheme = "Catppuccin";
           hide_logo = true;
           theme_mode = "dark";
-          corner_radius_scale = 0.0;
+          corner_radius_scale = 0.5;
         };
 
         keyboard = {

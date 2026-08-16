@@ -22,7 +22,7 @@
 
         settings = {
           shell = {
-            corner_radius_scale = 0.0;
+            corner_radius_scale = 0.5;
             telemetry_enabled = false;
             setup_wizard_enabled = false;
             polkit_agent = true;
