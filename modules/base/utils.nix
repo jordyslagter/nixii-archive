@@ -3,6 +3,8 @@
     { pkgs, ... }:
     {
       environment.systemPackages = with pkgs; [
+        # 7zip cli
+        _7zz
         bat
         fd
         ffmpeg
