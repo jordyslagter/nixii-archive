@@ -15,6 +15,7 @@
       self.nixosModules.caps2esc
 
       self.nixosModules.docker
+      self.nixosModules.virtual_machines
 
       {
         home-manager.users.loonii = {
